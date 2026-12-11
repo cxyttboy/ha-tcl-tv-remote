@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add TCL TV",
+        "data": {
+          "host": "TV IP address",
+          "name": "Name",
+          "mac": "MAC address (optional, for WoL)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This TV is already configured"
+    }
+  }
+}

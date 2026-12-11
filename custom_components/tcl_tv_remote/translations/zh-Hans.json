@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "添加 TCL 电视",
+        "description": "通过局域网协议添加 TCL/雷鸟电视。待机状态下也可添加。",
+        "data": {
+          "host": "电视 IP 地址",
+          "name": "名称",
+          "mac": "MAC 地址(可选, 用于 WoL 开机)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "该电视已添加"
+    }
+  }
+}

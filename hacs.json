@@ -1,0 +1,7 @@
+{
+  "name": "TCL TV (LAN Remote)",
+  "content_in_root": false,
+  "render_readme": true,
+  "zip_release": false,
+  "filename": "tcl_tv_remote"
+}
